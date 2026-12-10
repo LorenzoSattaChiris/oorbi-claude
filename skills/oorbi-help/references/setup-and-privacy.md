@@ -1,16 +1,8 @@
 # Links
 
-When Oorbi is connected, `get_oorbi_context` returns the current links for this account (Moves, Training, setup check). Prefer those. Otherwise use:
+When Oorbi is connected, `get_oorbi_context` returns the current links for this account (Moves, Training, setup check). Use those and pass them on as they are.
 
-| What | Link |
-|---|---|
-| Setup check for Oorbi in Chrome | https://oor.bi/troubleshoot |
-| Update Oorbi in Chrome | https://oor.bi/update |
-| Check an AI's training setting | https://oor.bi/data-sharing |
-| Moves in Oorbital | https://app.oorbital.ai/moves |
-| Training | https://app.oorbital.ai/training |
-| Privacy policy | https://oorbital.ai/privacy |
-| Terms | https://oorbital.ai/terms |
+If Oorbi is not connected, do not guess an address. Tell the person that Oorbital's setup check, privacy policy, terms and support page are linked from this plugin's directory listing and from the Oorbital website, and that the setup check in their own browser is the only check that can see their browser.
 
 # What each check can see
 

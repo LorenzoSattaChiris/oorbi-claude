@@ -8,4 +8,4 @@ Without written permission from Oorbital AI Limited you may not:
 - publish anything under a name, icon or listing that could be confused with Oorbi or Oorbital;
 - suggest that Oorbital AI Limited made, endorses, reviews or supports anything it did not publish.
 
-Only the versions published by Oorbital AI Limited in the ChatGPT and Claude directories are official. Requests: https://oorbital.ai.
+Only the versions published by Oorbital AI Limited in the ChatGPT and Claude directories are official. Requests go through the contact details on this plugin's directory listing.
