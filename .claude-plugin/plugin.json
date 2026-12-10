@@ -16,7 +16,7 @@
     "productivity",
     "ai at work"
   ],
-  "icon": "./assets/oorbi-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://oorbital.ai",
   "supportUrl": "https://oor.bi/troubleshoot",
   "privacyPolicyUrl": "https://oorbital.ai/privacy",
